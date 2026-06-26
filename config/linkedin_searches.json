@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "settings": {
+    "source": "linkedin"
+  },
+  "searches": [
+    {
+      "role": "DevOps Engineer",
+      "priority": 1,
+      "enabled": true,
+      "urls": [
+        {
+          "city": "Gothenburg",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=DevOps%20Engineer&location=Gothenburg&geoId=104114836&distance=50&f_TPR=r86400&position=1&pageNum=0"
+        },
+        {
+          "city": "Stockholm",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=DevOps%20Engineer&location=Stockholm&geoId=100907646&f_TPR=r86400&position=1&pageNum=0"
+        }
+      ]
+    },
+    {
+      "role": "Cloud Engineer",
+      "priority": 2,
+      "enabled": true,
+      "urls": [
+        {
+          "city": "Gothenburg",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=Cloud%20Engineer&location=Gothenburg&geoId=104114836&distance=50&f_TPR=r86400&position=1&pageNum=0"
+        },
+        {
+          "city": "Stockholm",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=Cloud%20Engineer&location=Stockholm&geoId=100907646&f_TPR=r86400&position=1&pageNum=0"
+        }
+      ]
+    },
+    {
+      "role": "Platform Engineer",
+      "priority": 3,
+      "enabled": true,
+      "urls": [
+        {
+          "city": "Gothenburg",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=Platform%20Engineer&location=Gothenburg&geoId=104114836&distance=50&f_TPR=r86400&position=1&pageNum=0"
+        },
+        {
+          "city": "Stockholm",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=Platform%20Engineer&location=Stockholm&geoId=100907646&f_TPR=r86400&position=1&pageNum=0"
+        }
+      ]
+    },
+    {
+      "role": "Site Reliability Engineer",
+      "priority": 4,
+      "enabled": true,
+      "urls": [
+        {
+          "city": "Gothenburg",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=Site%20Reliability%20Engineer&location=Gothenburg&geoId=104114836&distance=50&f_TPR=r86400&position=1&pageNum=0"
+        },
+        {
+          "city": "Stockholm",
+          "enabled": true,
+          "url": "https://www.linkedin.com/jobs/search?keywords=Site%20Reliability%20Engineer&location=Stockholm&geoId=100907646&f_TPR=r86400&position=1&pageNum=0"
+        }
+      ]
+    }
+  ]
+}
